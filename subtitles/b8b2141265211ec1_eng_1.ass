@@ -1,0 +1,292 @@
+[Script Info]
+Title: English
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Noto Sans,55,&H00FFFFFF,&H000000FF,&H00020713,&H00000000,0,0,0,0,100,100,0,0,1,3,0,2,10,10,10,1
+Style: MainTop,Noto Sans,55,&H00FFFFFF,&H000000FF,&H00020713,&H00000000,0,0,0,0,100,100,0,0,1,3,0,8,10,10,10
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:20.52,0:00:23.96,Main,,0,0,0,,Hey, guys. Do you feel like\Nwe're being watched?
+Dialogue: 0,0:00:25.36,0:00:26.52,Main,,0,0,0,,[ALL]\NHuh?
+Dialogue: 0,0:00:59.44,0:01:00.60,Main,,0,0,0,,[gasps]
+Dialogue: 0,0:01:06.36,0:01:08.92,Main,,0,0,0,,[LIUYUE JIANG]\NHey, Idler, how do I look?
+Dialogue: 0,0:01:12.44,0:01:13.76,Main,,0,0,0,,We're on a mission.
+Dialogue: 0,0:01:13.84,0:01:16.56,Main,,0,0,0,,You shouldn't use\Nthat trick in public.
+Dialogue: 0,0:01:16.64,0:01:19.36,Main,,0,0,0,,[LIUYUE JIANG sighs] I wore this\Nitchy {\i1}cheongsam{\i0} just for you.
+Dialogue: 0,0:01:19.44,0:01:22.16,Main,,0,0,0,,Try not thinking about\Nwork for a minute.
+Dialogue: 0,0:01:22.24,0:01:25.64,Main,,0,0,0,,[IDLER] Yue, do you feel like\Nmaybe something's off, here?
+Dialogue: 0,0:01:25.72,0:01:27.40,Main,,0,0,0,,[LIUYUE JIANG] The Seven-Star\NSquad's been following us,
+Dialogue: 0,0:01:27.48,0:01:29.28,Main,,0,0,0,,so maybe it's them.
+Dialogue: 0,0:01:30.24,0:01:31.48,Main,,0,0,0,,[MALE PASSENGER B]\NWhat was that?
+Dialogue: 0,0:01:31.56,0:01:32.76,Main,,0,0,0,,[MALE PASSENGER C]\NIt's turbulence, calm down.
+Dialogue: 0,0:01:32.84,0:01:35.36,Main,,0,0,0,,[MALE PASSENGER D]\NI got coffee all over my pants!
+Dialogue: 0,0:01:35.44,0:01:36.92,Main,,0,0,0,,[FEMALE ATTENDANT A] Good\Nevening, please return to your
+Dialogue: 0,0:01:37.00,0:01:39.24,Main,,0,0,0,,seats and fasten your seatbelts\Nuntil we're clear of all
+Dialogue: 0,0:01:39.32,0:01:40.96,Main,,0,0,0,,spiritual turbulence.
+Dialogue: 0,0:01:43.32,0:01:44.92,Main,,0,0,0,,[gasps]
+Dialogue: 0,0:01:45.84,0:01:46.76,Main,,0,0,0,,[FEMALE ATTENDANT A]\NExcuse me, ma'am,
+Dialogue: 0,0:01:46.84,0:01:49.16,Main,,0,0,0,,can you please\Nreturn to your seat?
+Dialogue: 0,0:01:49.24,0:01:53.20,Main,,0,0,0,,[gasps] Ma'am, are you\Nlistening to me?
+Dialogue: 0,0:01:53.28,0:01:55.44,Main,,0,0,0,,I need you to return to your\Nseat and fasten your seatbelt.
+Dialogue: 0,0:01:55.52,0:01:56.68,Main,,0,0,0,,[LIUYUE JIANG]\NShut it!
+Dialogue: 0,0:02:01.20,0:02:05.52,Main,,0,0,0,,Ha! When you're this powerful,\Nyou don't need seatbelts.
+Dialogue: 0,0:02:09.48,0:02:14.36,Main,,0,0,0,,[PASSENGERS yelling]
+Dialogue: 0,0:02:14.44,0:02:16.76,Main,,0,0,0,,[grunting]
+Dialogue: 0,0:02:16.84,0:02:18.28,Main,,0,0,0,,[IDLER]\NYue!
+Dialogue: 0,0:02:20.08,0:02:21.48,Main,,0,0,0,,[LIUYUE JIANG]\NIdler!
+Dialogue: 0,0:02:23.96,0:02:27.16,Main,,0,0,0,,[LIUYUE JIANG\Ngrunting, shouting]
+Dialogue: 0,0:02:28.72,0:02:31.40,Main,,0,0,0,,Yue!
+Dialogue: 0,0:02:34.24,0:02:39.04,Main,,0,0,0,,♪
+Dialogue: 0,0:04:13.16,0:04:15.80,Main,,0,0,0,,[GUO HAO] May I present the\Nworld's number one assassin,
+Dialogue: 0,0:04:15.88,0:04:16.96,Main,,0,0,0,,the Idle Beauty!
+Dialogue: 0,0:04:17.04,0:04:18.76,Main,,0,0,0,,Ten years ago, he was on\Na swordliner when it
+Dialogue: 0,0:04:18.84,0:04:21.96,Main,,0,0,0,,mysteriously crashed, and he\Nhasn't been seen since.
+Dialogue: 0,0:04:22.04,0:04:25.12,Main,,0,0,0,,This is the last\Nknown picture of him.
+Dialogue: 0,0:04:25.20,0:04:27.64,Main,,0,0,0,,Weird. Do you think\Nhe died in the crash?
+Dialogue: 0,0:04:27.72,0:04:31.08,Main,,0,0,0,,No. What I've heard is that\Nhe was severely injured,
+Dialogue: 0,0:04:31.16,0:04:34.20,Main,,0,0,0,,and he's been secretly living\Nin Songhai this whole time.
+Dialogue: 0,0:04:34.28,0:04:37.12,Main,,0,0,0,,Get this, rumor is that\Nsomeone spotted him.
+Dialogue: 0,0:04:37.20,0:04:38.52,Main,,0,0,0,,Said it was near here.
+Dialogue: 0,0:04:38.60,0:04:42.72,Main,,0,0,0,,[gasps] Maybe he has a\Nhideout close by? No way.
+Dialogue: 0,0:04:44.44,0:04:45.60,Main,,0,0,0,,[PAN SHENGCONG]\NIn case you weren't aware,
+Dialogue: 0,0:04:45.68,0:04:47.44,Main,,0,0,0,,that sound was the bell.
+Dialogue: 0,0:04:52.64,0:04:55.68,Main,,0,0,0,,[PAN SHENGCONG] Ahem. Minor\Naccidents aside, every student
+Dialogue: 0,0:04:55.76,0:04:58.72,Main,,0,0,0,,was able to complete their\Ndoom-breaking test.
+Dialogue: 0,0:04:58.80,0:05:00.88,Main,,0,0,0,,A Class Ordinary\Nstudent performed well
+Dialogue: 0,0:05:00.96,0:05:02.72,Main,,0,0,0,,and earned a spot\Nin our class.
+Dialogue: 0,0:05:02.80,0:05:04.92,Main,,0,0,0,,Let's give her a warm welcome!
+Dialogue: 0,0:05:05.00,0:05:06.08,Main,,0,0,0,,[MALE STUDENT A]\NIt's a girl!
+Dialogue: 0,0:05:06.16,0:05:07.76,Main,,0,0,0,,[FEMALE STUDENT A]\NShe's so cute!
+Dialogue: 0,0:05:08.92,0:05:10.68,Main,,0,0,0,,[WANG LING gasps]
+Dialogue: 0,0:05:10.76,0:05:11.80,Main,,0,0,0,,[gasps]
+Dialogue: 0,0:05:11.88,0:05:14.60,Main,,0,0,0,,[SUN RONG]\NGosh, he's looking at me again.
+Dialogue: 0,0:05:14.68,0:05:16.96,Main,,0,0,0,,That boy can't keep\Nhis eyes off me!
+Dialogue: 0,0:05:18.48,0:05:22.00,Main,,0,0,0,,Hi everyone!\NMy name is Lin Xiaoyu!
+Dialogue: 0,0:05:22.08,0:05:26.00,Main,,0,0,0,,Her test scores are rather\Nextraordinary, but do be kind.
+Dialogue: 0,0:05:26.08,0:05:28.96,Main,,0,0,0,,Her family is going\Nthrough a rough patch.
+Dialogue: 0,0:05:29.04,0:05:30.24,Main,,0,0,0,,[JINGKE SWORD gasps]
+Dialogue: 0,0:05:30.32,0:05:32.72,Main,,0,0,0,,Is it just me, or does the\Nnew girl look familiar?
+Dialogue: 0,0:05:33.56,0:05:35.56,Main,,0,0,0,,[PAN SHENGCONG] Professor Zukang\Nis currently busy,
+Dialogue: 0,0:05:35.64,0:05:37.56,Main,,0,0,0,,so I'll be your\Nsubstitute for the day.
+Dialogue: 0,0:05:37.64,0:05:40.52,Main,,0,0,0,,Please turn to page 58.
+Dialogue: 0,0:05:40.60,0:05:42.60,Main,,0,0,0,,[ZHUO YI]\NZukang any updates?
+Dialogue: 0,0:05:42.68,0:05:45.12,Main,,0,0,0,,[WANG ZUKANG] Hundred and\Ntwenty meters to target.
+Dialogue: 0,0:05:45.20,0:05:47.60,Main,,0,0,0,,Her spiritual energy\Nsignature is just ahead.
+Dialogue: 0,0:05:47.68,0:05:50.48,Main,,0,0,0,,Approach with caution.\NShe's dangerous.
+Dialogue: 0,0:05:50.56,0:05:52.00,Main,,0,0,0,,I'm no slouch myself.
+Dialogue: 0,0:05:52.08,0:05:54.44,Main,,0,0,0,,What? You think I can't\Nhandle an assassin?
+Dialogue: 0,0:05:56.76,0:05:58.48,Main,,0,0,0,,[ZHUO YI]\NPoint taken, carry on.
+Dialogue: 0,0:05:59.92,0:06:02.20,Main,,0,0,0,,I found her. Cutting the comms.
+Dialogue: 0,0:06:03.88,0:06:06.92,Main,,0,0,0,,[WANG ZUKANG] Jiang Liuyue,\Nwe have you surrounded.
+Dialogue: 0,0:06:07.00,0:06:09.04,Main,,0,0,0,,Trying to resist\Nwould be pointless.
+Dialogue: 0,0:06:09.12,0:06:10.52,Main,,0,0,0,,Time to give it up.
+Dialogue: 0,0:06:16.80,0:06:18.28,Main,,0,0,0,,[sighs]
+Dialogue: 0,0:06:19.56,0:06:22.76,Main,,0,0,0,,All those years,\Nwhere were you hiding?
+Dialogue: 0,0:06:23.88,0:06:25.32,Main,,0,0,0,,[WANG ZUKANG, ZHUO YI gasp]
+Dialogue: 0,0:06:27.92,0:06:31.56,Main,,0,0,0,,[LIUYUE JIANG laughs]\NDoes it really matter?
+Dialogue: 0,0:06:31.64,0:06:33.32,Main,,0,0,0,,These cultivation quacks\Ncouldn't find me
+Dialogue: 0,0:06:33.40,0:06:35.84,Main,,0,0,0,,if they were using GPS.
+Dialogue: 0,0:06:35.92,0:06:37.12,Main,,0,0,0,,I thought he was smarter.
+Dialogue: 0,0:06:37.20,0:06:40.60,Main,,0,0,0,,I can't believe he fell\Nfor such an obvious trap.
+Dialogue: 0,0:06:40.68,0:06:44.00,Main,,0,0,0,,Hang tight, little sister.\NHere I come.
+Dialogue: 0,0:06:49.88,0:06:51.24,Main,,0,0,0,,[GUO HAO sighs]
+Dialogue: 0,0:06:51.32,0:06:53.16,Main,,0,0,0,,[GUO HAO] I've also heard that\NJiang Liuying was captured
+Dialogue: 0,0:06:53.24,0:06:57.92,Main,,0,0,0,,by the Seven-Star Squad...\Nand locked up on campus.
+Dialogue: 0,0:06:58.00,0:06:59.48,Main,,0,0,0,,You're joking, right?
+Dialogue: 0,0:06:59.56,0:07:02.40,Main,,0,0,0,,Our security is terrible,\NI don't buy it.
+Dialogue: 0,0:07:02.48,0:07:04.40,Main,,0,0,0,,[GUO HAO] We're talking about\Nthe same school that had a
+Dialogue: 0,0:07:04.48,0:07:07.08,Main,,0,0,0,,Giant Frog sealed\Nunderground, remember?
+Dialogue: 0,0:07:07.16,0:07:09.80,Main,,0,0,0,,Listen, the word on the street\Nis there's a massive prison
+Dialogue: 0,0:07:09.88,0:07:11.76,Main,,0,0,0,,hidden under faction sixty.
+Dialogue: 0,0:07:11.84,0:07:14.24,Main,,0,0,0,,Strong enough to\Ncontain a demon king.
+Dialogue: 0,0:07:15.32,0:07:17.08,Main,,0,0,0,,That was the lady\Nfrom the picture--
+Dialogue: 0,0:07:17.16,0:07:18.72,Main,,0,0,0,,Don't just stand there!
+Dialogue: 0,0:07:20.92,0:07:22.16,Main,,0,0,0,,[GUO HAO]\NHold up!
+Dialogue: 0,0:07:28.40,0:07:30.48,Main,,0,0,0,,[CHEN CHAO]\NHuh? Where'd she go?
+Dialogue: 0,0:07:30.56,0:07:33.48,Main,,0,0,0,,[GUO HAO] Huh? This has gotta\Nbe a storage room, right?
+Dialogue: 0,0:07:33.56,0:07:35.96,Main,,0,0,0,,We just saw her.\NShe couldn't have gone far.
+Dialogue: 0,0:07:38.88,0:07:40.44,Main,,0,0,0,,[WANG LING]\NSomeone lives in here.
+Dialogue: 0,0:07:42.00,0:07:43.52,Main,,0,0,0,,[CHEN CHAO, GUO HAO gasp]
+Dialogue: 0,0:07:43.60,0:07:46.04,Main,,0,0,0,,[CHEN CHAO] Is this Idle\NBeauty's secret hideout?
+Dialogue: 0,0:07:46.12,0:07:47.56,Main,,0,0,0,,I see.
+Dialogue: 0,0:07:47.64,0:07:50.60,Main,,0,0,0,,Whoever's hiding here has made\Nthemselves pretty comfortable.
+Dialogue: 0,0:07:50.68,0:07:53.68,Main,,0,0,0,,Trash is full,\Nbed is a total mess.
+Dialogue: 0,0:07:53.76,0:07:56.84,Main,,0,0,0,,Pretty lazy for the\Nworld's best assassin.
+Dialogue: 0,0:07:56.92,0:08:00.80,Main,,0,0,0,,[WANG LING]\NHm...? Somebody's coming.
+Dialogue: 0,0:08:00.88,0:08:03.04,Main,,0,0,0,,[CHEN CHAO gasps]\NThe Idle Beauty's back!
+Dialogue: 0,0:08:03.12,0:08:04.56,Main,,0,0,0,,Shut up and hide!
+Dialogue: 0,0:08:04.64,0:08:06.72,Main,,0,0,0,,[XIAOYU LIN hums]
+Dialogue: 0,0:08:20.56,0:08:22.04,Main,,0,0,0,,[XIAOYU LIN sighs]
+Dialogue: 0,0:08:22.12,0:08:23.00,Main,,0,0,0,,[CHEN CHAO, GUO HAO gasp]
+Dialogue: 0,0:08:23.08,0:08:24.64,Main,,0,0,0,,Who's there?!
+Dialogue: 0,0:08:24.72,0:08:26.60,Main,,0,0,0,,Sorry, I know this\Nlooks a little weird,
+Dialogue: 0,0:08:26.68,0:08:28.60,Main,,0,0,0,,but we weren't trying\Nto spy on you.
+Dialogue: 0,0:08:28.68,0:08:30.36,Main,,0,0,0,,[CHEN CHAO grunts]\NYeah!
+Dialogue: 0,0:08:30.44,0:08:34.76,Main,,0,0,0,,[gasps]\NYou freakin' creeps!
+Dialogue: 0,0:08:34.84,0:08:36.36,Main,,0,0,0,,No, no. It's not\Nwhat it looks like.
+Dialogue: 0,0:08:36.44,0:08:38.28,Main,,0,0,0,,Whatever your name is,\NI can explain.
+Dialogue: 0,0:08:38.36,0:08:39.92,Main,,0,0,0,,Lin Xiaoyu, bro!
+Dialogue: 0,0:08:40.00,0:08:41.88,Main,,0,0,0,,What are you doing\Nin my room?!
+Dialogue: 0,0:08:41.96,0:08:44.56,Main,,0,0,0,,[CHEN CHAO gasps] This isn't\NIdle Beauty's secret hideout?
+Dialogue: 0,0:08:44.64,0:08:45.72,Main,,0,0,0,,[GUO HAO]\NGuess not.
+Dialogue: 0,0:08:45.80,0:08:47.08,Main,,0,0,0,,We didn't think your\Nroom would be so messy.
+Dialogue: 0,0:08:47.16,0:08:49.80,Main,,0,0,0,,[gasps]\NWho are you to judge?
+Dialogue: 0,0:08:49.88,0:08:51.24,Main,,0,0,0,,[CHEN CHAO, GUO HAO gasp]
+Dialogue: 0,0:08:55.16,0:08:56.48,Main,,0,0,0,,[ALL]\NHm?
+Dialogue: 0,0:08:56.56,0:09:01.12,Main,,0,0,0,,[ALL yell]
+Dialogue: 0,0:09:01.20,0:09:02.56,Main,,0,0,0,,[WANG LING sighs]
+Dialogue: 0,0:09:03.96,0:09:06.20,Main,,0,0,0,,[gasps] Wait, what are\Nyou doing down here?
+Dialogue: 0,0:09:06.28,0:09:09.00,Main,,0,0,0,,[LIUYUE JIANG] Is it a crime\Nto miss my baby sister?
+Dialogue: 0,0:09:09.08,0:09:11.64,Main,,0,0,0,,I wanted to see how\Nyou were doing.
+Dialogue: 0,0:09:11.72,0:09:13.32,Main,,0,0,0,,[LIUYUE JIANG chuckling]\NWhere are the guards?
+Dialogue: 0,0:09:13.40,0:09:16.00,Main,,0,0,0,,Doesn't matter,\Nthey couldn't stop me.
+Dialogue: 0,0:09:16.08,0:09:18.92,Main,,0,0,0,,Yeah, you're right. Now free me!
+Dialogue: 0,0:09:19.00,0:09:21.24,Main,,0,0,0,,We can team up and revive\Nthe Shadow Faction.
+Dialogue: 0,0:09:21.32,0:09:23.24,Main,,0,0,0,,[LIUYUE JIANG]\NOh, sweetheart.
+Dialogue: 0,0:09:23.32,0:09:26.48,Main,,0,0,0,,Do you honestly think I broke\Ninto prison to rescue you?
+Dialogue: 0,0:09:26.56,0:09:28.08,Main,,0,0,0,,[gasps]
+Dialogue: 0,0:09:28.16,0:09:30.20,Main,,0,0,0,,In forty-three ninety-six,
+Dialogue: 0,0:09:30.28,0:09:33.00,Main,,0,0,0,,you had a contract to\Nassassinate Sun Rong.
+Dialogue: 0,0:09:33.08,0:09:34.56,Main,,0,0,0,,Did you fulfill it?
+Dialogue: 0,0:09:34.64,0:09:36.48,Main,,0,0,0,,[LIUYING JIANG] Did they send\Nyou here to take me out?
+Dialogue: 0,0:09:36.56,0:09:38.32,Main,,0,0,0,,How did you get\Ninvolved with them?
+Dialogue: 0,0:09:38.40,0:09:40.44,Main,,0,0,0,,You failed to complete\Nyour mission, sis.
+Dialogue: 0,0:09:40.52,0:09:42.56,Main,,0,0,0,,You knew there'd\Nbe consequences.
+Dialogue: 0,0:09:42.64,0:09:44.92,Main,,0,0,0,,[chuckles]\NAll for some demons?
+Dialogue: 0,0:09:45.00,0:09:46.72,Main,,0,0,0,,I dare you to kill me!
+Dialogue: 0,0:09:48.48,0:09:50.60,Main,,0,0,0,,[LIUYUE JIANG]\NHa!
+Dialogue: 0,0:09:50.68,0:09:55.84,Main,,0,0,0,,Before I do that, you and I,\Nwe need to have a little chat.
+Dialogue: 0,0:09:55.92,0:10:00.32,Main,,0,0,0,,[GUO HAO, XIAOYU LIN,\NCHEN CHAO yelling]
+Dialogue: 0,0:10:00.40,0:10:04.00,Main,,0,0,0,,Sorry, carry on.
+Dialogue: 0,0:10:04.08,0:10:08.76,Main,,0,0,0,,[GUO HAO, XIAOYU LIN,\NCHEN CHAO yelling]
+Dialogue: 0,0:10:08.84,0:10:11.64,Main,,0,0,0,,Master, I think I\Nfound a safe place.
+Dialogue: 0,0:10:11.72,0:10:12.92,Main,,0,0,0,,Good.
+Dialogue: 0,0:10:16.76,0:10:20.04,Main,,0,0,0,,[GUO HAO, XIAOYU LIN,\NCHEN CHAO grunt]
+Dialogue: 0,0:10:20.12,0:10:23.16,Main,,0,0,0,,[GUO HAO grunts]\NI thought we'd never land.
+Dialogue: 0,0:10:23.24,0:10:25.04,Main,,0,0,0,,Where the heck are we anyway?
+Dialogue: 0,0:10:25.12,0:10:28.80,Main,,0,0,0,,I can't see anything.\NIt's pitch black.
+Dialogue: 0,0:10:28.88,0:10:32.08,Main,,0,0,0,,[XIAOYU LIN] You sicko,\Nget your hands off me!
+Dialogue: 0,0:10:32.16,0:10:36.16,Main,,0,0,0,,[GUO HAO grunts]\NYou've got to be kidding me.
+Dialogue: 0,0:10:36.24,0:10:38.04,Main,,0,0,0,,Guys, I think we found it.
+Dialogue: 0,0:10:38.12,0:10:41.56,Main,,0,0,0,,[CHEN CHAO] Wait, is this\NIdle Beauty's secret hideout?
+Dialogue: 0,0:10:41.64,0:10:43.60,Main,,0,0,0,,Why this room?
+Dialogue: 0,0:10:43.68,0:10:46.80,Main,,0,0,0,,The other rooms were filled\Nwith creatures or full of traps.
+Dialogue: 0,0:10:46.88,0:10:48.96,Main,,0,0,0,,This was the safest option.
+Dialogue: 0,0:10:49.04,0:10:51.72,Main,,0,0,0,,[CHEN CHAO] This is the Li's\Nbrand knife he uses to kill.
+Dialogue: 0,0:10:51.80,0:10:55.00,Main,,0,0,0,,Crazy. Those rumors\Nweren't rumors after all.
+Dialogue: 0,0:10:55.08,0:10:56.36,Main,,0,0,0,,[XIAOYU LIN]\NGuys, check this out!
+Dialogue: 0,0:10:56.44,0:10:57.68,Main,,0,0,0,,[CHEN CHAO, GUO HAO]\NHm?
+Dialogue: 0,0:10:57.76,0:11:00.68,Main,,0,0,0,,[GUO HAO] Isn't this the\Ninfamous "wall of clues"?
+Dialogue: 0,0:11:00.76,0:11:03.24,Main,,0,0,0,,You think Idle Beauty's\Ninvestigating something special?
+Dialogue: 0,0:11:03.32,0:11:06.32,Main,,0,0,0,,[GUO HAO grunts]\N"Swordliner Crash Mystery,"
+Dialogue: 0,0:11:06.40,0:11:07.48,Main,,0,0,0,,published ten years ago.
+Dialogue: 0,0:11:07.56,0:11:08.84,Main,,0,0,0,,[CHEN CHAO]\N"Leadership Change after
+Dialogue: 0,0:11:08.92,0:11:10.76,Main,,0,0,0,,Shadow Faction In-fighting".
+Dialogue: 0,0:11:10.84,0:11:13.56,Main,,0,0,0,,[GUO HAO] Hold on.\NWe definitely saw her earlier!
+Dialogue: 0,0:11:15.88,0:11:17.56,Main,,0,0,0,,[LIUYUE JIANG]\NWhen we first crossed paths,
+Dialogue: 0,0:11:17.64,0:11:19.44,Main,,0,0,0,,I was on a mission.
+Dialogue: 0,0:11:19.52,0:11:21.84,Main,,0,0,0,,How could I not fall\Nfor that face?
+Dialogue: 0,0:11:25.32,0:11:27.52,Main,,0,0,0,,[LIUYUE JIANG] We were an\Ninseparable force working
+Dialogue: 0,0:11:27.60,0:11:32.20,Main,,0,0,0,,together near, far, wherever\Nbusiness and life took us.
+Dialogue: 0,0:11:32.28,0:11:36.52,Main,,0,0,0,,And eventually I became\NShadow Faction's boss.
+Dialogue: 0,0:11:36.60,0:11:38.32,Main,,0,0,0,,I was on top of the world.
+Dialogue: 0,0:11:38.40,0:11:40.04,Main,,0,0,0,,Of my hundred years\Non this earth,
+Dialogue: 0,0:11:40.12,0:11:44.12,Main,,0,0,0,,those were the best times of\Nmy life, but they didn't last.
+Dialogue: 0,0:11:44.20,0:11:48.40,Main,,0,0,0,,[LIUYUE JIANG shouts]
+Dialogue: 0,0:11:48.48,0:11:51.00,Main,,0,0,0,,[LIUYUE JIANG] That day,\Neverything was taken from me.
+Dialogue: 0,0:11:51.08,0:11:54.36,Main,,0,0,0,,For ten years, I endured my\Nimprisonment in the demon world.
+Dialogue: 0,0:11:54.44,0:11:55.88,Main,,0,0,0,,I was ripped from\Nthe one I love
+Dialogue: 0,0:11:55.96,0:11:59.32,Main,,0,0,0,,and forced to live every\Nmoment in unspeakable agony!
+Dialogue: 0,0:11:59.40,0:12:00.92,Main,,0,0,0,,Confined in that\Ndreadful palace,
+Dialogue: 0,0:12:01.00,0:12:04.60,Main,,0,0,0,,I translated documents from\Nthe human to the demon tongue.
+Dialogue: 0,0:12:04.68,0:12:06.40,Main,,0,0,0,,Which is how I stumbled\Nonto a contract
+Dialogue: 0,0:12:06.48,0:12:08.64,Main,,0,0,0,,assigned to the Shadow Faction.
+Dialogue: 0,0:12:08.72,0:12:11.32,Main,,0,0,0,,And I knew... it was you!
+Dialogue: 0,0:12:11.40,0:12:12.72,Main,,0,0,0,,You destroyed the swordliner,
+Dialogue: 0,0:12:12.80,0:12:15.16,Main,,0,0,0,,just to try and steal my\Nseat on the throne!
+Dialogue: 0,0:12:15.24,0:12:18.84,Main,,0,0,0,,Yeah. Of course I wanted\Nyour job, but that wasn't me.
+Dialogue: 0,0:12:18.92,0:12:23.80,Main,,0,0,0,,Lies! The demon world sent me\Nto eliminate you, traitor.
+Dialogue: 0,0:12:23.88,0:12:28.08,Main,,0,0,0,,Goodbye, sis. Failed leader\Nof the Shadow Faction.
+Dialogue: 0,0:12:31.48,0:12:32.40,Main,,0,0,0,,[gasps]
+Dialogue: 0,0:12:32.48,0:12:33.64,Main,,0,0,0,,No!
+Dialogue: 0,0:12:33.72,0:12:34.92,Main,,0,0,0,,[WANG ZUKANG]\NWhat you think you know about
+Dialogue: 0,0:12:35.00,0:12:37.84,Main,,0,0,0,,the past is wrong, Yue.
+Dialogue: 0,0:12:37.92,0:12:40.96,Main,,0,0,0,,[GUO HAO] Alright, let's see if\Nwe can put the pieces together.
+Dialogue: 0,0:12:41.04,0:12:43.20,Main,,0,0,0,,The timeline starts\Nten years ago.
+Dialogue: 0,0:12:43.28,0:12:45.08,Main,,0,0,0,,And we're right\Nwhere it all began,
+Dialogue: 0,0:12:45.16,0:12:47.48,Main,,0,0,0,,here in Songhai's Faction Sixty.
+Dialogue: 0,0:12:47.56,0:12:51.20,Main,,0,0,0,,Weird things happened that day.\NThree, to be exact.
+Dialogue: 0,0:12:51.28,0:12:53.36,Main,,0,0,0,,First, we have the\Nswordliner crash.
+Dialogue: 0,0:12:53.44,0:12:55.40,Main,,0,0,0,,The Idle Beauty and the\Nleader of the Shadow Faction
+Dialogue: 0,0:12:55.48,0:12:56.80,Main,,0,0,0,,were on board.
+Dialogue: 0,0:12:56.88,0:12:58.84,Main,,0,0,0,,The Shadow Faction\Nboss was missing.
+Dialogue: 0,0:12:58.92,0:13:01.44,Main,,0,0,0,,Allegedly, she was\Nthrown out of the liner.
+Dialogue: 0,0:13:01.52,0:13:04.64,Main,,0,0,0,,[GUO HAO]\NMm-hm! Yeah, that sounds right.
+Dialogue: 0,0:13:04.72,0:13:07.76,Main,,0,0,0,,Anyone remember the second\Nincident that happened that day?
+Dialogue: 0,0:13:07.84,0:13:10.00,Main,,0,0,0,,There was an invasion!\NThe Giant Frog!
+Dialogue: 0,0:13:10.08,0:13:11.52,Main,,0,0,0,,[GUO HAO]\NYou got it!
+Dialogue: 0,0:13:11.60,0:13:14.64,Main,,0,0,0,,Which is also when the massive\Nportal opened above the city.
+Dialogue: 0,0:13:14.72,0:13:16.12,Main,,0,0,0,,What's the third thing, then?
+Dialogue: 0,0:13:16.20,0:13:18.48,Main,,0,0,0,,Master Zhuo beat the Giant Frog.
+Dialogue: 0,0:13:18.56,0:13:20.16,Main,,0,0,0,,[GUO HAO, CHEN CHAO gasp]
+Dialogue: 0,0:13:20.24,0:13:22.60,Main,,0,0,0,,I think I'm finally\Nstarting to get it.
+Dialogue: 0,0:13:31.48,0:13:33.00,Main,,0,0,0,,[MALE CIVILIAN A]\NLook, what's that?
+Dialogue: 0,0:13:33.08,0:13:35.56,Main,,0,0,0,,[MALE CIVILIAN B]\NOh no!
+Dialogue: 0,0:13:35.64,0:13:38.04,Main,,0,0,0,,[MALE CIVILIAN C]\NRun! Come on, run!
+Dialogue: 0,0:13:39.84,0:13:42.68,Main,,0,0,0,,[FROGGY 2] Give all your\Nspiritual force to me!
+Dialogue: 0,0:13:46.00,0:13:47.80,Main,,0,0,0,,[FROGGY 2 laughs]\NYes!
+Dialogue: 0,0:13:47.88,0:13:50.92,Main,,0,0,0,,A side dish has unwittingly\Ndelivered itself.
+Dialogue: 0,0:13:55.28,0:13:57.32,Main,,0,0,0,,[FROGGY 2 groans]
+Dialogue: 0,0:13:59.76,0:14:04.52,Main,,0,0,0,,[PASSENGERS shouting]
+Dialogue: 0,0:14:04.60,0:14:06.92,Main,,0,0,0,,[grunts]
+Dialogue: 0,0:14:07.00,0:14:08.52,Main,,0,0,0,,[IDLER]\NYue!
+Dialogue: 0,0:14:08.60,0:14:10.48,Main,,0,0,0,,[LIUYUE JIANG]\NIdler!
+Dialogue: 0,0:14:10.56,0:14:12.04,Main,,0,0,0,,[LIUYUE JIANG gasps]
+Dialogue: 0,0:14:13.64,0:14:15.60,Main,,0,0,0,,I hate being bothered\Nwhile eating crispy noodles.
+Dialogue: 0,0:14:15.68,0:14:16.96,Main,,0,0,0,,[FROGGY 2 grunts]
+Dialogue: 0,0:14:33.76,0:14:39.04,Main,,0,0,0,,[LIUYUE JIANG shouts]
+Dialogue: 0,0:14:39.12,0:14:41.80,Main,,0,0,0,,[IDLER]\NYue!
+Dialogue: 0,0:14:55.68,0:14:56.96,Main,,0,0,0,,[IDLER grunts]
+Dialogue: 0,0:15:00.84,0:15:04.04,Main,,0,0,0,,Yue!
+Dialogue: 0,0:15:04.12,0:15:06.36,Main,,0,0,0,,[GUO HAO] After the crash,\Nthe Idle Beauty went into hiding
+Dialogue: 0,0:15:06.44,0:15:09.00,Main,,0,0,0,,in a secret base\Nbelow faction sixty,
+Dialogue: 0,0:15:09.08,0:15:11.20,Main,,0,0,0,,waiting for his\Nbeloved to return.
+Dialogue: 0,0:15:11.28,0:15:14.64,Main,,0,0,0,,Guys, I think we've just\Nuncovered the truth.
+Dialogue: 0,0:15:14.72,0:15:16.08,Main,,0,0,0,,[CHEN CHAO]\NI can't believe it!
+Dialogue: 0,0:15:16.16,0:15:20.44,Main,,0,0,0,,The world's top assassin was\Na sweet, brokenhearted soul!
+Dialogue: 0,0:15:20.52,0:15:24.08,Main,,0,0,0,,He really loved her!\NHe waited for ten years!
+Dialogue: 0,0:15:24.16,0:15:27.32,Main,,0,0,0,,[WANG ZUKANG] My love,\NI concealed my identity
+Dialogue: 0,0:15:27.40,0:15:30.60,Main,,0,0,0,,and waited for you in\Nthe last place I saw you.
+Dialogue: 0,0:15:30.68,0:15:35.12,Main,,0,0,0,,Ten years... and I\Nfinally see your face.
+Dialogue: 0,0:15:35.20,0:15:39.80,Main,,0,0,0,,My sweet Kangy, y-you...\Nyou put on a few pounds.
+Dialogue: 0,0:15:41.92,0:15:44.32,Main,,0,0,0,,Losing you was difficult,\Nyou know?
+Dialogue: 0,0:15:44.40,0:15:47.44,Main,,0,0,0,,When the sadness consumed me,\NI would devour my feelings.
+Dialogue: 0,0:15:47.52,0:15:49.64,Main,,0,0,0,,This thick body reflects\Nthe weight of the sorrow
+Dialogue: 0,0:15:49.72,0:15:51.16,Main,,0,0,0,,that dragged me down.
+Dialogue: 0,0:15:51.24,0:15:52.52,Main,,0,0,0,,Kangy.
+Dialogue: 0,0:15:58.92,0:16:01.76,Main,,0,0,0,,[LIUYING JIANG] First, you try\Nto kill me on false pretenses,
+Dialogue: 0,0:16:01.84,0:16:05.28,Main,,0,0,0,,and now you're torturing me\Nwith sickening affection.
+Dialogue: 0,0:16:05.36,0:16:08.48,Main,,0,0,0,,I'd rather be dead\Nthan have to see this!
+Dialogue: 0,0:16:08.56,0:16:10.76,Main,,0,0,0,,Sweetheart, you remember?
+Dialogue: 0,0:16:10.84,0:16:13.84,Main,,0,0,0,,You said you were gonna take me\Nto see the moonlit stars
+Dialogue: 0,0:16:13.92,0:16:16.76,Main,,0,0,0,,and fly around the world.\NI didn't forget!
+Dialogue: 0,0:16:16.84,0:16:19.52,Main,,0,0,0,,I'm taking you to see those\Nmoonlit stars right now.
+Dialogue: 0,0:16:19.60,0:16:21.96,Main,,0,0,0,,Let's fly away!
+Dialogue: 0,0:16:22.04,0:16:26.04,Main,,0,0,0,,[LIUYING JIANG groans]\NI think I'm gonna be sick!
+Dialogue: 0,0:16:26.12,0:16:30.04,Main,,0,0,0,,Somebody, please, have the\Ndecency to kill me!
+Dialogue: 0,0:16:33.96,0:16:38.76,MainTop,,0,0,0,,♪
+Dialogue: 0,0:18:09.60,0:18:12.56,Main,,0,0,0,,[GUO HAO sighs] I thought we'd\Nbe trapped down there forever.
+Dialogue: 0,0:18:12.64,0:18:15.80,Main,,0,0,0,,Thank God Wang Ling found\Nthis top secret elevator.
+Dialogue: 0,0:18:15.88,0:18:18.48,Main,,0,0,0,,[XIAOYU LIN sighs] At least you\Ndidn't skip on your first day
+Dialogue: 0,0:18:18.56,0:18:20.04,Main,,0,0,0,,in Class Elite.
+Dialogue: 0,0:18:23.60,0:18:25.56,Main,,0,0,0,,[WANG ZUKANG,\NLIUYUE JIANG giggle]
+Dialogue: 0,0:18:27.36,0:18:28.56,Main,,0,0,0,,[ALL]\NHuh?
+Dialogue: 0,0:18:35.68,0:18:37.12,Main,,0,0,0,,Huh...
+

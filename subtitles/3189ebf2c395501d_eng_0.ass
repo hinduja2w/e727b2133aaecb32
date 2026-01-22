@@ -1,0 +1,260 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayDepth: 0
+WrapStyle: 0
+PlayResX: 640
+PlayResY: 360
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline,cls StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Noto Sans SemBd,25,&H00FFFFFF,&H000000FF,&H00020713,&H00000000,0,0,0,0,100,100,0,0,1,1,0,2,20,20,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:21.04,0:00:25.08,Default,,0,0,0,,Anyone here who is\Nnot following this animation?
+Dialogue: 0,0:00:55.00,0:01:02.00,Default,,0,0,0,,{\an8}"VOGUE"
+Dialogue: 0,0:01:08.84,0:01:11.64,Default,,0,0,0,,Idler, am I beautiful?
+Dialogue: 0,0:01:15.44,0:01:16.80,Default,,0,0,0,,We are on a mission now.
+Dialogue: 0,0:01:16.80,0:01:20.04,Default,,0,0,0,,Don't show your art of\Nbeautification in public.
+Dialogue: 0,0:01:20.04,0:01:22.52,Default,,0,0,0,,I prepared this {\i1}cheongsam{\i0}\Nespecially for you.
+Dialogue: 0,0:01:22.52,0:01:24.72,Default,,0,0,0,,Don't have anything else\Nin your mind except work?
+Dialogue: 0,0:01:25.56,0:01:26.56,Default,,0,0,0,,Yue,
+Dialogue: 0,0:01:26.56,0:01:29.20,Default,,0,0,0,,don't you feel something is unusual?
+Dialogue: 0,0:01:29.20,0:01:32.48,Default,,0,0,0,,The Seven-Star Squad that's been following\Nus. Are they going to make a move?
+Dialogue: 0,0:01:33.76,0:01:35.04,Default,,0,0,0,,That was that?
+Dialogue: 0,0:01:35.04,0:01:36.40,Default,,0,0,0,,Turbulence. Turbulence.
+Dialogue: 0,0:01:36.40,0:01:37.64,Default,,0,0,0,,It spilt on my pants.
+Dialogue: 0,0:01:37.64,0:01:39.16,Default,,0,0,0,,{\an8}"Toilets out of Service"
+Dialogue: 0,0:01:38.12,0:01:39.16,Default,,0,0,0,,It startled me.
+Dialogue: 0,0:01:39.16,0:01:41.32,Default,,0,0,0,,Dear passengers, the spiritual impulses\Nin the Songhai airspace are not steady,
+Dialogue: 0,0:01:41.32,0:01:42.28,Default,,0,0,0,,causing occasional bumps of the liner.
+Dialogue: 0,0:01:42.28,0:01:44.60,Default,,0,0,0,,Please return to your seats\Nand fasten your seatbelts.
+Dialogue: 0,0:01:50.08,0:01:51.00,Default,,0,0,0,,The lady over there,
+Dialogue: 0,0:01:51.00,0:01:53.24,Default,,0,0,0,,please return to your seat\Nand faster your seatbelt.
+Dialogue: 0,0:01:56.28,0:01:57.52,Default,,0,0,0,,The passenger over there,
+Dialogue: 0,0:01:57.52,0:01:58.96,Default,,0,0,0,,please follow Air Spirits regulations.
+Dialogue: 0,0:01:58.96,0:02:00.24,Default,,0,0,0,,Go back to your seat\Nand fasten your seatbelt.
+Dialogue: 0,0:02:00.24,0:02:01.88,Default,,0,0,0,,Shut up.
+Dialogue: 0,0:02:07.04,0:02:10.92,Default,,0,0,0,,With the power I've mastered,\Ndo I need to fasten my seatbelt?
+Dialogue: 0,0:02:22.24,0:02:23.48,Default,,0,0,0,,Yue.
+Dialogue: 0,0:02:25.64,0:02:27.32,Default,,0,0,0,,Idler.
+Dialogue: 0,0:02:34.52,0:02:38.24,Default,,0,0,0,,Yue.
+Dialogue: 0,0:02:46.60,0:02:52.72,Default,,0,0,0,,{\an8}"Adapted from the story of the same\Ntitle by author Ku Xuan from\NChinese Qidian Website of Yuewen Group"\N"The Daily Life of the Immortal King"
+Dialogue: 0,0:04:17.04,0:04:19.80,Default,,0,0,0,,{\an8}"The Daily Life of the Immortal King\NSeason 2"
+Dialogue: 0,0:04:19.92,0:04:23.36,Default,,0,0,0,,{\an8}"Episode Three:\NThe Idle Beauty"
+Dialogue: 0,0:04:23.60,0:04:27.24,Default,,0,0,0,,The swordliner with the Idle\NBeauty on board crashed.
+Dialogue: 0,0:04:27.24,0:04:30.12,Default,,0,0,0,,The world's No. 1 assassin disappeared.
+Dialogue: 0,0:04:30.12,0:04:32.88,Default,,0,0,0,,There has been no sign of\Nhim for the last 10 years.
+Dialogue: 0,0:04:32.88,0:04:35.96,Default,,0,0,0,,This is the only video\Nimage he left behind.
+Dialogue: 0,0:04:35.96,0:04:38.84,Default,,0,0,0,,Was he killed in the crash?
+Dialogue: 0,0:04:38.84,0:04:42.92,Default,,0,0,0,,No. Rumor has it that the\NIdle Beauty was severely hurt
+Dialogue: 0,0:04:42.92,0:04:45.80,Default,,0,0,0,,and has been living in\Nseclusion in Songhai ever since.
+Dialogue: 0,0:04:45.80,0:04:50.44,Default,,0,0,0,,Besides, rumor also has it that\Nsomeone saw him near our faction.
+Dialogue: 0,0:04:51.76,0:04:54.52,Default,,0,0,0,,Does that mean the Idle\NBeauty's secret abode is nearby?
+Dialogue: 0,0:04:56.24,0:04:59.28,Default,,0,0,0,,Didn't you hear the bell?
+Dialogue: 0,0:05:06.12,0:05:09.48,Default,,0,0,0,,The doom breaking test a\Nfew days ago had a little accident,
+Dialogue: 0,0:05:09.48,0:05:11.36,Default,,0,0,0,,but was concluded smoothly.
+Dialogue: 0,0:05:11.36,0:05:13.96,Default,,0,0,0,,One of the Class Ordinary\Nstudents performed excellently
+Dialogue: 0,0:05:13.96,0:05:16.40,Default,,0,0,0,,and is transferred to Class Elite.\NLet's show our welcome.
+Dialogue: 0,0:05:18.20,0:05:20.12,Default,,0,0,0,,It's a girl. She's so cute.
+Dialogue: 0,0:05:25.00,0:05:28.44,Default,,0,0,0,,Oh dear.  Brother Wang's\Neyes are on me again.
+Dialogue: 0,0:05:28.44,0:05:30.40,Default,,0,0,0,,So he has been\Nwatching me all the time.
+Dialogue: 0,0:05:31.84,0:05:33.12,Default,,0,0,0,,Hello, everyone.
+Dialogue: 0,0:05:33.12,0:05:35.56,Default,,0,0,0,,I'm Lin Xiaoyu from Phase 2, Class 1.
+Dialogue: 0,0:05:35.56,0:05:38.00,Default,,0,0,0,,Lin Xiaoyu has excellent academic scores,
+Dialogue: 0,0:05:38.00,0:05:39.72,Default,,0,0,0,,but her family has some difficulties.
+Dialogue: 0,0:05:39.72,0:05:41.40,Default,,0,0,0,,So, please take care of her, everybody.
+Dialogue: 0,0:05:43.56,0:05:47.44,Default,,0,0,0,,This new girl looks familiar somehow.
+Dialogue: 0,0:05:47.44,0:05:49.28,Default,,0,0,0,,Instructor Wang has\Nsomething to attend to.
+Dialogue: 0,0:05:49.28,0:05:50.72,Default,,0,0,0,,I'll be taking his place today.
+Dialogue: 0,0:05:50.72,0:05:53.12,Default,,0,0,0,,Open your books and turn to page 58.
+Dialogue: 0,0:05:54.60,0:05:56.96,Default,,0,0,0,,Instructor Wang, how is it going?
+Dialogue: 0,0:05:56.96,0:05:59.36,Default,,0,0,0,,120 meters to target.
+Dialogue: 0,0:05:59.36,0:06:01.72,Default,,0,0,0,,Her spiritual energy\Nfocus is right ahead.
+Dialogue: 0,0:06:02.84,0:06:03.88,Default,,0,0,0,,Be careful, Instructor Wang.
+Dialogue: 0,0:06:03.88,0:06:05.20,Default,,0,0,0,,She is a supreme assassin.
+Dialogue: 0,0:06:05.20,0:06:07.20,Default,,0,0,0,,And I am a supreme instructor.
+Dialogue: 0,0:06:07.20,0:06:08.92,Default,,0,0,0,,You have any doubts\Nabout my capabilities?
+Dialogue: 0,0:06:11.60,0:06:13.16,Default,,0,0,0,,All right. Got it.
+Dialogue: 0,0:06:14.92,0:06:16.76,Default,,0,0,0,,Target spotted. I'm going to hang up.
+Dialogue: 0,0:06:19.00,0:06:22.36,Default,,0,0,0,,Jiang Liuyue, you are surrounded.
+Dialogue: 0,0:06:22.36,0:06:24.44,Default,,0,0,0,,Don't make any\Nmeaningless resistance.
+Dialogue: 0,0:06:24.44,0:06:25.76,Default,,0,0,0,,Surrender yourself now.
+Dialogue: 0,0:06:35.40,0:06:39.32,Default,,0,0,0,,For all these years,\Nwhere have you been?
+Dialogue: 0,0:06:47.08,0:06:48.88,Default,,0,0,0,,For all these years,
+Dialogue: 0,0:06:48.88,0:06:52.64,Default,,0,0,0,,these cultivation cruise fools\Nhaven't had any progress.
+Dialogue: 0,0:06:52.64,0:06:54.60,Default,,0,0,0,,That was such an obvious\Ntrick to lure him away,
+Dialogue: 0,0:06:54.60,0:06:57.48,Default,,0,0,0,,but he still took the bait.
+Dialogue: 0,0:06:57.48,0:07:01.48,Default,,0,0,0,,My silly sister, here I come.
+Dialogue: 0,0:07:03.44,0:07:06.36,Default,,0,0,0,,{\an8}"Sealed Place"
+Dialogue: 0,0:07:08.08,0:07:09.48,Default,,0,0,0,,Rumor has it
+Dialogue: 0,0:07:09.48,0:07:12.64,Default,,0,0,0,,that after being captured\Nby the Seven-Star Squad...
+Dialogue: 0,0:07:13.80,0:07:15.36,Default,,0,0,0,,...Jiang Liuying has been\Nimprisoned in faction.
+Dialogue: 0,0:07:15.36,0:07:20.24,Default,,0,0,0,,{\an8}"Gentlemen"
+Dialogue: 0,0:07:15.52,0:07:17.12,Default,,0,0,0,,Are you kidding?
+Dialogue: 0,0:07:17.12,0:07:20.24,Default,,0,0,0,,With the poor security at Faction 60,\Nthere is no way to keep her securely here.
+Dialogue: 0,0:07:20.24,0:07:21.80,Default,,0,0,0,,Don't forget
+Dialogue: 0,0:07:21.80,0:07:24.80,Default,,0,0,0,,that the Giant Frog was sealed\Nunderground at Faction 60.
+Dialogue: 0,0:07:24.80,0:07:26.92,Default,,0,0,0,,That's why rumor has it
+Dialogue: 0,0:07:26.92,0:07:30.00,Default,,0,0,0,,that there is a giant\Nsupreme jail at our faction,
+Dialogue: 0,0:07:30.00,0:07:32.00,Default,,0,0,0,,a jail of a high level, enough\Nto suppress a demon king.
+Dialogue: 0,0:07:33.76,0:07:35.32,Default,,0,0,0,,That was the lady in the photo.
+Dialogue: 0,0:07:35.32,0:07:36.76,Default,,0,0,0,,What are you waiting for? Go after her.
+Dialogue: 0,0:07:48.52,0:07:50.64,Default,,0,0,0,,Where is she?
+Dialogue: 0,0:07:50.64,0:07:52.52,Default,,0,0,0,,This is a lumber room, isn't it?
+Dialogue: 0,0:07:52.52,0:07:54.24,Default,,0,0,0,,Where is the lady we just saw?
+Dialogue: 0,0:07:57.96,0:07:59.20,Default,,0,0,0,,It seems that someone lives here.
+Dialogue: 0,0:08:03.24,0:08:05.52,Default,,0,0,0,,Is this Idle Beauty's secret abode?
+Dialogue: 0,0:08:05.52,0:08:07.20,Default,,0,0,0,,Interesting.
+Dialogue: 0,0:08:07.20,0:08:10.28,Default,,0,0,0,,The owner must've been hiding in\Nthis place for quite some time.
+Dialogue: 0,0:08:10.28,0:08:11.72,Default,,0,0,0,,He doesn't tidy his bed.
+Dialogue: 0,0:08:11.72,0:08:13.76,Default,,0,0,0,,He doesn't empty his trash bin.
+Dialogue: 0,0:08:13.76,0:08:16.08,Default,,0,0,0,,What an idle life for\Nworld's No. 1 assassin.
+Dialogue: 0,0:08:19.60,0:08:21.16,Default,,0,0,0,,Somebody is coming.
+Dialogue: 0,0:08:21.76,0:08:23.60,Default,,0,0,0,,The Idle Beauty is back.
+Dialogue: 0,0:08:23.60,0:08:25.60,Default,,0,0,0,,Let's hide. Now.
+Dialogue: 0,0:08:44.36,0:08:46.56,Default,,0,0,0,,Who is there?
+Dialogue: 0,0:08:46.56,0:08:47.56,Default,,0,0,0,,We...
+Dialogue: 0,0:08:47.56,0:08:50.36,Default,,0,0,0,,We didn't mean to pry.
+Dialogue: 0,0:08:50.36,0:08:51.32,Default,,0,0,0,,That's right.
+Dialogue: 0,0:08:53.92,0:08:55.92,Default,,0,0,0,,You psychos.
+Dialogue: 0,0:08:57.00,0:08:58.24,Default,,0,0,0,,You... What's your name...
+Dialogue: 0,0:08:58.24,0:09:00.12,Default,,0,0,0,,Little sister, I can explain.
+Dialogue: 0,0:09:00.12,0:09:01.72,Default,,0,0,0,,Her name is Lin Xiaoyu.
+Dialogue: 0,0:09:02.20,0:09:03.96,Default,,0,0,0,,What are you doing in my room?
+Dialogue: 0,0:09:03.96,0:09:06.72,Default,,0,0,0,,What? Isn't this the Idle\NBeauty's secret abode?
+Dialogue: 0,0:09:06.72,0:09:09.84,Default,,0,0,0,,Isn't it? We didn't know you lived\Nin such a messy place.
+Dialogue: 0,0:09:10.80,0:09:12.56,Default,,0,0,0,,None of your business.
+Dialogue: 0,0:09:27.80,0:09:29.56,Default,,0,0,0,,What are you doing here?
+Dialogue: 0,0:09:29.56,0:09:32.36,Default,,0,0,0,,I missed my lovely little sister.
+Dialogue: 0,0:09:32.36,0:09:34.92,Default,,0,0,0,,Isn't it OK if I come to pay her a visit?
+Dialogue: 0,0:09:34.92,0:09:36.96,Default,,0,0,0,,Where are the guards\Nof the supreme jail?
+Dialogue: 0,0:09:36.96,0:09:39.52,Default,,0,0,0,,Those useless things\Nhave nothing to stop me.
+Dialogue: 0,0:09:39.52,0:09:42.48,Default,,0,0,0,,Good. Sister, remove my restraints.
+Dialogue: 0,0:09:42.48,0:09:45.00,Default,,0,0,0,,We can join our forces\Nand revive the Shadow Faction.
+Dialogue: 0,0:09:45.00,0:09:47.16,Default,,0,0,0,,My silly little sister,
+Dialogue: 0,0:09:47.16,0:09:50.44,Default,,0,0,0,,do you think I broke into\Nthe supreme jail to save you?
+Dialogue: 0,0:09:52.12,0:09:54.28,Default,,0,0,0,,In Cultivation Year 4396,
+Dialogue: 0,0:09:54.28,0:09:57.28,Default,,0,0,0,,there was a contract to\Nassassinate Ms. Sun Rong.
+Dialogue: 0,0:09:57.28,0:09:58.64,Default,,0,0,0,,Did you fulfill it?
+Dialogue: 0,0:09:58.64,0:10:00.96,Default,,0,0,0,,So, you were sent here by party A.
+Dialogue: 0,0:10:00.96,0:10:02.84,Default,,0,0,0,,How did you get involved with them?
+Dialogue: 0,0:10:02.84,0:10:05.20,Default,,0,0,0,,Mission unaccomplished.
+Dialogue: 0,0:10:05.20,0:10:06.92,Default,,0,0,0,,You should know the consequences.
+Dialogue: 0,0:10:08.44,0:10:11.96,Default,,0,0,0,,It was nothing but a mission of the\Ndemon world. Kill me if you dare.
+Dialogue: 0,0:10:15.60,0:10:20.36,Default,,0,0,0,,Before I do that,\NI want to settle a score.
+Dialogue: 0,0:10:25.76,0:10:27.40,Default,,0,0,0,,Sorry. Keep going.
+Dialogue: 0,0:10:34.48,0:10:37.64,Default,,0,0,0,,Master, I've found a secure room.
+Dialogue: 0,0:10:37.64,0:10:39.08,Default,,0,0,0,,Good.
+Dialogue: 0,0:10:47.96,0:10:49.44,Default,,0,0,0,,Finally landed.
+Dialogue: 0,0:10:49.44,0:10:51.64,Default,,0,0,0,,What is this place?
+Dialogue: 0,0:10:51.64,0:10:53.08,Default,,0,0,0,,It's so dark.
+Dialogue: 0,0:10:53.08,0:10:54.36,Default,,0,0,0,,I can see anything.
+Dialogue: 0,0:10:55.60,0:10:57.80,Default,,0,0,0,,You rascal. Take your hand away.
+Dialogue: 0,0:11:00.40,0:11:02.52,Default,,0,0,0,,My goodness.
+Dialogue: 0,0:11:02.52,0:11:04.56,Default,,0,0,0,,Is this place...
+Dialogue: 0,0:11:02.52,0:11:07.60,Default,,0,0,0,,{\an8}"B"
+Dialogue: 0,0:11:04.56,0:11:07.60,Default,,0,0,0,,the Idle Beauty's secret abode?
+Dialogue: 0,0:11:08.76,0:11:10.64,Default,,0,0,0,,Did you pick this room on purpose?
+Dialogue: 0,0:11:10.64,0:11:14.08,Default,,0,0,0,,In other rooms, there are\Neither traps or fierce beasts.
+Dialogue: 0,0:11:14.08,0:11:16.64,Default,,0,0,0,,This is the only one secure.
+Dialogue: 0,0:11:16.64,0:11:19.24,Default,,0,0,0,,This is the Li's Kitchen Knife\Nthat the Idle Beauty uses.
+Dialogue: 0,0:11:19.24,0:11:22.84,Default,,0,0,0,,It seems that the rumors are true.
+Dialogue: 0,0:11:22.84,0:11:24.32,Default,,0,0,0,,Have a look over here.
+Dialogue: 0,0:11:25.12,0:11:28.16,Default,,0,0,0,,Isn't this the legendary wall of clues?
+Dialogue: 0,0:11:28.16,0:11:31.96,Default,,0,0,0,,Is the Idle Beauty\Ninvestigating something special?
+Dialogue: 0,0:11:31.96,0:11:35.64,Default,,0,0,0,,A swordliner crash 10 years ago.
+Dialogue: 0,0:11:35.64,0:11:37.48,Default,,0,0,0,,In-fighting of the Shadow Faction.
+Dialogue: 0,0:11:37.48,0:11:38.76,Default,,0,0,0,,Changes of Senior Personnel.
+Dialogue: 0,0:11:39.40,0:11:40.24,Default,,0,0,0,,Wait a minute.
+Dialogue: 0,0:11:40.24,0:11:42.28,Default,,0,0,0,,This lady. Isn't she...?
+Dialogue: 0,0:11:44.36,0:11:48.36,Default,,0,0,0,,I met the Idle Beauty\Non one of my missions,
+Dialogue: 0,0:11:48.36,0:11:50.44,Default,,0,0,0,,and fell for his\Nunspeakable features.
+Dialogue: 0,0:11:54.24,0:11:58.40,Default,,0,0,0,,We began to join\Nhands in our actions.
+Dialogue: 0,0:11:58.40,0:12:02.00,Default,,0,0,0,,We traveled on lands\Nand oceans near and far,
+Dialogue: 0,0:12:02.00,0:12:05.88,Default,,0,0,0,,and I became leader\Nof the Shadow Faction.
+Dialogue: 0,0:12:05.88,0:12:07.56,Default,,0,0,0,,That was the\Nclimax of my life.
+Dialogue: 0,0:12:08.92,0:12:11.56,Default,,0,0,0,,It gave me the best memories\Nof the 100 years I've lived...
+Dialogue: 0,0:12:12.60,0:12:13.96,Default,,0,0,0,,...until...
+Dialogue: 0,0:12:18.48,0:12:21.08,Default,,0,0,0,,...that incident deprived\Nme of everything.
+Dialogue: 0,0:12:21.08,0:12:24.96,Default,,0,0,0,,Ten years. I dropped into the demon\Nworld and endured it for 10 years.
+Dialogue: 0,0:12:24.96,0:12:27.04,Default,,0,0,0,,I was separated from the\None I loved for 10 years,
+Dialogue: 0,0:12:27.04,0:12:29.76,Default,,0,0,0,,and spent every day in pains.
+Dialogue: 0,0:12:29.76,0:12:32.24,Default,,0,0,0,,I was locked in that sick palace,
+Dialogue: 0,0:12:32.24,0:12:35.20,Default,,0,0,0,,translating documents of\Nthe human and demon worlds.
+Dialogue: 0,0:12:35.20,0:12:37.20,Default,,0,0,0,,One day I camp upon\Nan assassination contract
+Dialogue: 0,0:12:37.20,0:12:39.04,Default,,0,0,0,,assigned to the Shadow\NFaction by the demon world.
+Dialogue: 0,0:12:39.04,0:12:40.80,Default,,0,0,0,,{\an8}"Contract"\N"Party A"\N"Party B: Jiang Liuying"
+Dialogue: 0,0:12:39.44,0:12:40.80,Default,,0,0,0,,Then I realized
+Dialogue: 0,0:12:40.80,0:12:42.40,Default,,0,0,0,,it was you
+Dialogue: 0,0:12:42.40,0:12:44.12,Default,,0,0,0,,who blew up the\Nswordliner with me on board
+Dialogue: 0,0:12:44.12,0:12:46.28,Default,,0,0,0,,and seized my position as the\Nleader of the Shadow Faction!
+Dialogue: 0,0:12:46.28,0:12:48.48,Default,,0,0,0,,Sister, I did intend to seize\Nyour position at some point,
+Dialogue: 0,0:12:48.48,0:12:50.00,Default,,0,0,0,,but the crash had\Nnothing to do with me.
+Dialogue: 0,0:12:50.00,0:12:51.00,Default,,0,0,0,,Shup up.
+Dialogue: 0,0:12:51.00,0:12:55.36,Default,,0,0,0,,The demon world has sent me\Nto get rid of you the traitor.
+Dialogue: 0,0:12:55.36,0:12:59.80,Default,,0,0,0,,Farewell, leader of the Shadow Faction.
+Dialogue: 0,0:13:04.28,0:13:05.52,Default,,0,0,0,,Who is that?
+Dialogue: 0,0:13:05.52,0:13:08.40,Default,,0,0,0,,That was not the truth of\Nthe incident 10 years ago,
+Dialogue: 0,0:13:08.40,0:13:10.08,Default,,0,0,0,,Yue.
+Dialogue: 0,0:13:10.08,0:13:11.00,Default,,0,0,0,,Come on.
+Dialogue: 0,0:13:11.00,0:13:12.52,Default,,0,0,0,,Let's straighten out the information.
+Dialogue: 0,0:13:12.52,0:13:15.20,Default,,0,0,0,,First, time, which is 10 years ago.
+Dialogue: 0,0:13:15.20,0:13:17.76,Default,,0,0,0,,{\an8}"60 Songhai"\N"Faction 42"   "Songhai Faction"
+Dialogue: 0,0:13:15.72,0:13:17.76,Default,,0,0,0,,Then, place, Songhai Faction 60,
+Dialogue: 0,0:13:17.76,0:13:19.88,Default,,0,0,0,,which is the coordinates\Nwe are sitting on.
+Dialogue: 0,0:13:19.88,0:13:23.64,Default,,0,0,0,,At that time in this place,\Nthree things happened.
+Dialogue: 0,0:13:23.64,0:13:24.88,Default,,0,0,0,,The first thing.
+Dialogue: 0,0:13:24.88,0:13:27.28,Default,,0,0,0,,The swordliner with the Idle Beauty and\Nthe leader of the Shadow Faction on board
+Dialogue: 0,0:13:27.28,0:13:29.72,Default,,0,0,0,,was hit in the air above Faction 60.
+Dialogue: 0,0:13:29.72,0:13:31.80,Default,,0,0,0,,The leader of the Shadow Faction\Nwasn't wearing her seatbelt
+Dialogue: 0,0:13:31.80,0:13:32.84,Default,,0,0,0,,and was thrown out of the liner,
+Dialogue: 0,0:13:32.84,0:13:34.60,Default,,0,0,0,,thus becoming the only\Npassenger that was missing.
+Dialogue: 0,0:13:36.00,0:13:37.56,Default,,0,0,0,,The second thing.
+Dialogue: 0,0:13:37.56,0:13:41.16,Default,,0,0,0,,Do you remember what happened\Nin Songhai 10 years ago?
+Dialogue: 0,0:13:41.16,0:13:43.72,Default,,0,0,0,,Do you mean the\Ninvasion of the Giant Frog?
+Dialogue: 0,0:13:43.72,0:13:44.88,Default,,0,0,0,,That's right.
+Dialogue: 0,0:13:44.88,0:13:48.36,Default,,0,0,0,,At that time, the portal to the alien\Nworld opened right above Faction 60.
+Dialogue: 0,0:13:48.36,0:13:49.92,Default,,0,0,0,,What is the third thing?
+Dialogue: 0,0:13:49.92,0:13:53.40,Default,,0,0,0,,On that day, Master Zhuo beat the\NGiant Frog with only one blow of his fist.
+Dialogue: 0,0:13:54.44,0:13:56.84,Default,,0,0,0,,I'm beginning to understand everything.
+Dialogue: 0,0:14:05.12,0:14:07.04,Default,,0,0,0,,Look. What's that?
+Dialogue: 0,0:14:11.80,0:14:13.44,Default,,0,0,0,,Run.
+Dialogue: 0,0:14:14.40,0:14:16.96,Default,,0,0,0,,Give your spiritual force to me.
+Dialogue: 0,0:14:23.04,0:14:25.84,Default,,0,0,0,,Come on.\NA side dish has delivered itself.
+Dialogue: 0,0:14:43.04,0:14:44.40,Default,,0,0,0,,Yue.
+Dialogue: 0,0:14:44.40,0:14:46.40,Default,,0,0,0,,Idler.
+Dialogue: 0,0:14:48.32,0:14:49.40,Default,,0,0,0,,{\an8}"Little Raccoon"
+Dialogue: 0,0:14:49.56,0:14:51.72,Default,,0,0,0,,I hate being bothered while\NI'm eating crispy noodles.
+Dialogue: 0,0:15:16.40,0:15:19.36,Default,,0,0,0,,Yue.
+Dialogue: 0,0:15:39.16,0:15:42.40,Default,,0,0,0,,Yue.
+Dialogue: 0,0:15:42.40,0:15:47.72,Default,,0,0,0,,Then the Idle Beauty set up a\Nsecret base under Faction 60
+Dialogue: 0,0:15:47.72,0:15:50.00,Default,,0,0,0,,to wait for the return\Nof his companion.
+Dialogue: 0,0:15:50.00,0:15:53.32,Default,,0,0,0,,That was the truth behind everything.
+Dialogue: 0,0:15:54.08,0:15:59.12,Default,,0,0,0,,The world's No. 1 assassin\Nis such a spoony man.
+Dialogue: 0,0:15:59.12,0:16:03.40,Default,,0,0,0,,The Idle Beauty waited for 10 years.
+Dialogue: 0,0:16:03.40,0:16:06.48,Default,,0,0,0,,Yue, I concealed my identity
+Dialogue: 0,0:16:06.48,0:16:09.72,Default,,0,0,0,,and waited in the exact\Nplace where I lost you.
+Dialogue: 0,0:16:10.12,0:16:14.36,Default,,0,0,0,,Finally, I see you today.
+Dialogue: 0,0:16:14.84,0:16:18.00,Default,,0,0,0,,Kang,
+Dialogue: 0,0:16:18.00,0:16:20.00,Default,,0,0,0,,You've gained so much weight.
+Dialogue: 0,0:16:21.76,0:16:24.24,Default,,0,0,0,,To ease the pain of losing you,
+Dialogue: 0,0:16:24.24,0:16:26.96,Default,,0,0,0,,I devoured foods\Nwhenever I felt downhearted.
+Dialogue: 0,0:16:26.96,0:16:31.52,Default,,0,0,0,,The thick fat reflects my\Nheavy thoughts for you.
+Dialogue: 0,0:16:31.52,0:16:32.76,Default,,0,0,0,,Kang.
+Dialogue: 0,0:16:38.88,0:16:42.60,Default,,0,0,0,,First you came out of\Nnowhere to kill me for nothing,
+Dialogue: 0,0:16:42.60,0:16:45.16,Default,,0,0,0,,and now you are showing your\Nlove right in front of my eyes.
+Dialogue: 0,0:16:46.12,0:16:47.96,Default,,0,0,0,,I'd rather you kill me now.
+Dialogue: 0,0:16:49.72,0:16:51.96,Default,,0,0,0,,Kang, do you still remember
+Dialogue: 0,0:16:51.96,0:16:55.24,Default,,0,0,0,,you said that you would take me\Nto see the stars and the moon,
+Dialogue: 0,0:16:55.24,0:16:58.28,Default,,0,0,0,,to play on the swing, and to\Nswing to the end of the world.
+Dialogue: 0,0:16:58.28,0:17:00.92,Default,,0,0,0,,I'm taking you now to\Nthe stars and the moon,
+Dialogue: 0,0:17:00.92,0:17:02.20,Default,,0,0,0,,to play on the swing.
+Dialogue: 0,0:17:05.44,0:17:07.36,Default,,0,0,0,,That's enough.
+Dialogue: 0,0:17:07.36,0:17:11.36,Default,,0,0,0,,Somebody please kill me.
+Dialogue: 0,0:18:56.48,0:18:59.00,Default,,0,0,0,,I had thought we would be trapped\Nin the secret abode forever.
+Dialogue: 0,0:18:59.00,0:19:02.52,Default,,0,0,0,,Thank God Wang Ling found the\Nelevator behind the bookcase.
+Dialogue: 0,0:19:04.04,0:19:07.60,Default,,0,0,0,,And I cut classes the first day\NI was transferred to Class Elite.
+
